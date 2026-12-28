@@ -19,6 +19,7 @@ jobs:
 
             user: SouprP
             filename: github-metrics.svg
+            repositories_batch: 25
 
             template: classic
             base: header, activity, repositories
